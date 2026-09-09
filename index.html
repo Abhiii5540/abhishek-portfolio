@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Abhishek Kumar, a full-stack software engineer building dependable backends, responsive products, and AI-powered workflows." />
+  <meta name="theme-color" content="#080a13" />
+  <meta property="og:title" content="Abhishek Kumar | Full-Stack Software Engineer" />
+  <meta property="og:description"
+    content="Scalable backend systems, thoughtful product experiences, and practical AI automation." />
+  <meta property="og:type" content="website" />
+  <title>Abhishek Kumar | Full-Stack Software Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas class="ambient-canvas" id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Abhishek Kumar, home">
+        <span class="brand-mark">AK</span>
+        <span class="brand-status"><i aria-hidden="true"></i></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"
+        aria-label="Open navigation" data-menu-toggle>
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links" data-nav-links>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="assets/Abhishek_Kumar_resume.pdf" download>
+          Résumé <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell section" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>01</span> Full-stack software engineer</p>
+        <h1 id="hero-title">
+          Engineering the
+          <span class="gradient-text">quietly powerful.</span>
+        </h1>
+        <p class="hero-intro">
+          I’m <strong>Abhishek Kumar</strong>. I build resilient backend systems,
+          responsive web products, and AI-assisted workflows that turn complex
+          operations into clear, dependable experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">
+            Explore selected work
+            <span class="button-icon" aria-hidden="true">↘</span>
+          </a>
+          <a class="button button-ghost" href="assets/Abhishek_Kumar_resume.pdf" download>
+            Download résumé
+          </a>
+        </div>
+
+        <div class="hero-links" aria-label="Professional profiles">
+          <a href="https://github.com/Abhiii5540" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/kumar-abhishek-07" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:abhidba17785@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay" aria-label="Career highlights">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-core">
+          <span class="core-kicker">Systems / Product / AI</span>
+          <img
+            class="core-photo"
+            src="assets/abhishek-profile-pic.png"
+            alt="Abhishek Kumar"
+            width="864"
+            height="1184"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <span class="core-note">Built for scale</span>
+        </div>
+        <div class="metric-chip metric-top">
+          <strong>3+</strong>
+          <span>years building</span>
+        </div>
+        <div class="metric-chip metric-right">
+          <strong>70%</strong>
+          <span>performance gain</span>
+        </div>
+        <div class="metric-chip metric-bottom">
+          <strong>10M+</strong>
+          <span>accounts impacted</span>
+        </div>
+        <div class="visual-caption"><span></span> Bengaluru, India · 12.97° N</div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+        <span>Scroll to explore</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <div class="ticker" aria-label="Core technologies">
+      <div class="ticker-track">
+        <span>Java</span><i></i><span>Spring Boot</span><i></i><span>React</span><i></i>
+        <span>Node.js</span><i></i><span>FastAPI</span><i></i><span>Oracle SQL</span><i></i>
+        <span>PostgreSQL</span><i></i><span>Docker</span><i></i><span>Generative AI</span><i></i>
+        <span aria-hidden="true">Java</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">Spring Boot</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">React</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">Node.js</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">FastAPI</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">Oracle SQL</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">PostgreSQL</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">Docker</span><i aria-hidden="true"></i>
+        <span aria-hidden="true">Generative AI</span><i aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <section class="about shell section" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span> About</p>
+        <h2 id="about-title">Useful software starts with <em>clear thinking.</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card about-story reveal">
+          <p class="lead">
+            I’m a full-stack engineer who is most at home where backend depth meets
+            product clarity.
+          </p>
+          <p>
+            At Oracle, I deliver Java and Spring Boot services, REST integrations,
+            and Oracle SQL/PLSQL workflows for FLEXCUBE implementations across Chile,
+            Mexico, and Peru. I enjoy finding the small architectural decision that
+            removes a large operational headache.
+          </p>
+          <p>
+            My toolkit spans web interfaces, cloud-ready delivery, and pragmatic AI
+            integration — with maintainability, observability, and real user value as
+            the through-line.
+          </p>
+          <div class="about-signoff">
+            <span class="signature">Abhishek</span>
+            <span>Building with intent since 2022</span>
+          </div>
+        </article>
+
+        <div class="impact-grid reveal reveal-delay" aria-label="Selected career impact">
+          <article class="impact-card accent-mint">
+            <span class="impact-index">A</span>
+            <strong>8 hrs → 20 min</strong>
+            <p>High-volume operational process automated with AI-assisted utilities.</p>
+          </article>
+          <article class="impact-card accent-violet">
+            <span class="impact-index">B</span>
+            <strong>~75% lower</strong>
+            <p>Latency for Mexico RT and CASA modules after advanced SQL analysis.</p>
+          </article>
+          <article class="impact-card accent-blue">
+            <span class="impact-index">C</span>
+            <strong>3 countries</strong>
+            <p>Banking implementations supported across Latin America.</p>
+          </article>
+          <article class="impact-card accent-coral">
+            <span class="impact-index">D</span>
+            <strong>25+ problems</strong>
+            <p>Core Java assessments created with JUnit-backed evaluation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience shell section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <p class="eyebrow"><span>03</span> Experience</p>
+          <h2 id="experience-title">From hard problems to <em>measurable outcomes.</em></h2>
+        </div>
+        <p>
+          Enterprise systems demand rigor. My work blends hands-on delivery,
+          performance diagnosis, modernization, and production ownership.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span>2023 — Now</span>
+            <span>Bengaluru</span>
+          </div>
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <div class="role-line">
+              <div>
+                <p>Oracle</p>
+                <h3>Technical Consultant</h3>
+              </div>
+              <span class="role-number">01</span>
+            </div>
+            <ul>
+              <li>Delivering Java/Spring Boot services, REST integrations, and Oracle SQL/PLSQL workflows for Oracle
+                FLEXCUBE.</li>
+              <li>Modernized enterprise environments through Oracle 11g-to-19c migration, SVN-to-Git transition, and
+                repeatable CI/CD delivery.</li>
+              <li>Supporting multi-country production releases through diagnosis, defect resolution, log analysis, and
+                integration troubleshooting.</li>
+            </ul>
+            <div class="tag-row">
+              <span>Java</span><span>Spring Boot</span><span>Oracle SQL</span><span>CI/CD</span><span>Microservices</span><span>JMS</span><span>SOLID</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span>Jan — Apr 2022</span>
+            <span>Remote</span>
+          </div>
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <div class="role-line">
+              <div>
+                <p>StackRoute Learning</p>
+                <h3>Java Developer Intern</h3>
+              </div>
+              <span class="role-number">02</span>
+            </div>
+            <ul>
+              <li>Created 25+ Core Java assessment problems and JUnit test suites.</li>
+              <li>Built analytics-based feedback that improved learner insights by 60% and received full-time offers.
+              </li>
+            </ul>
+            <div class="tag-row"><span>Core Java</span><span>JUnit</span><span>Analytics</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills shell section" aria-labelledby="skills-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>04</span> Capabilities</p>
+        <h2 id="skills-title">A versatile stack. A <em>systems mindset.</em></h2>
+      </div>
+
+      <div class="skills-grid reveal">
+        <article class="skill-card">
+          <span class="skill-icon" aria-hidden="true">{ }</span>
+          <h3>Backend & APIs</h3>
+          <p>Java, Spring Boot, Node.js, Express, FastAPI, REST, GraphQL, microservices</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon" aria-hidden="true">◫</span>
+          <h3>Product surfaces</h3>
+          <p>React, Redux, JavaScript, TypeScript, HTML5, CSS3, responsive UI systems</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon" aria-hidden="true">⌁</span>
+          <h3>Data & delivery</h3>
+          <p>Oracle SQL, PL/SQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, Jenkins, GitHub Actions</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon" aria-hidden="true">✦</span>
+          <h3>Applied AI</h3>
+          <p>OpenAI APIs, LLM workflows, prompt engineering, Copilot, Codex, automation tooling</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work shell section" id="work" aria-labelledby="work-title">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <p class="eyebrow"><span>05</span> Selected work</p>
+          <h2 id="work-title">Proof lives in the <em>outcome.</em></h2>
+        </div>
+        <p>
+          A mix of independent product work and enterprise engineering. Confidential
+          client details stay private; the technical impact does not.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-visual expense-visual" aria-hidden="true">
+            <div class="expense-window">
+              <div class="expense-bar"><i></i><i></i><i></i><span>SPEND / 2026</span></div>
+              <div class="expense-total"><span>Monthly spend</span><strong>₹48,260</strong><em>↓ 12.4%</em></div>
+              <div class="expense-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="expense-insight"><span>✦ AI insight</span>
+                <p>Dining spend is trending lower this month.</p>
+              </div>
+            </div>
+            <div class="floating-label label-api">FastAPI</div>
+            <div class="floating-label label-ai">OpenAI</div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span>Featured build</span><span>Full-stack / AI</span></div>
+            <h3>AI Expense Intelligence Platform</h3>
+            <p>
+              An AI-powered expense product that categorizes transactions, answers
+              natural-language finance questions, and turns activity into useful
+              summaries, budgets, reports, and spending insights.
+            </p>
+            <div class="project-details">
+              <div><span>Architecture</span><strong>React · Node.js · FastAPI</strong></div>
+              <div><span>Data</span><strong>PostgreSQL · REST APIs</strong></div>
+              <div><span>Delivery</span><strong>Docker · AWS · CI/CD</strong></div>
+            </div>
+            <a class="text-link" href="https://github.com/Abhiii5540/ai-expense-intelligence-platform" target="_blank"
+              rel="noreferrer">
+              Explore the repository <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card project-compact reveal">
+          <div class="project-visual performance-visual" aria-hidden="true">
+            <div class="speed-ring"><strong>70%</strong><span>faster</span></div>
+            <div class="code-lines"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span>Enterprise impact</span><span>Oracle FLEXCUBE</span></div>
+            <h3>Banking platform performance</h3>
+            <p>Backend and database optimization across Java services and SQL/PLSQL workflows, improving platform
+              performance by up to 70%.</p>
+            <div class="tag-row"><span>Spring Boot</span><span>PL/SQL</span><span>Diagnostics</span></div>
+          </div>
+        </article>
+
+        <article class="project-card project-compact reveal reveal-delay">
+          <div class="project-visual automation-visual" aria-hidden="true">
+            <div class="automation-flow">
+              <span>8 hours</span><i>→</i><strong>20 min</strong>
+            </div>
+            <div class="flow-nodes"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span>Operational AI</span><span>10M+ accounts</span></div>
+            <h3>Intelligent process automation</h3>
+            <p>AI-assisted utilities and automation workflows that compressed a high-volume process from a working day
+              to minutes.</p>
+            <div class="tag-row"><span>Automation</span><span>AI tooling</span><span>Scale</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-work reveal" aria-labelledby="more-work-title">
+        <div class="more-work-heading">
+          <p class="eyebrow"><span>+</span> More from GitHub</p>
+          <h3 id="more-work-title">Experiments that sharpen the craft.</h3>
+        </div>
+        <div class="repo-list">
+          <a href="https://github.com/Abhiii5540/Quiz-Application" target="_blank" rel="noreferrer">
+            <span class="repo-number">01</span>
+            <span class="repo-copy">
+              <strong>Quiz Application</strong>
+              <small>Spring Boot microservices · Eureka · OpenFeign · API Gateway</small>
+            </span>
+            <span class="repo-language"><i></i> Java</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/Abhiii5540/JournalApp" target="_blank" rel="noreferrer">
+            <span class="repo-number">02</span>
+            <span class="repo-copy">
+              <strong>JournalApp</strong>
+              <small>Spring Boot REST API · MongoDB · Redis · Kafka · testing</small>
+            </span>
+            <span class="repo-language"><i></i> Java</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/Abhiii5540/MultiUserChatApp" target="_blank" rel="noreferrer">
+            <span class="repo-number">03</span>
+            <span class="repo-copy">
+              <strong>MultiUserChatApp</strong>
+              <small>Java sockets · multithreading · TCP/IP · Swing</small>
+            </span>
+            <span class="repo-language"><i></i> Java</span>
+            <span class="repo-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="education shell section" aria-labelledby="education-title">
+      <div class="education-card reveal">
+        <div>
+          <p class="eyebrow"><span>06</span> Education</p>
+          <h2 id="education-title">Computer Science & Engineering</h2>
+        </div>
+        <div class="education-detail">
+          <strong>DIT University, Dehradun</strong>
+          <span>B.Tech · 2019 — 2023</span>
+          <span>CGPA 7.75 / 10</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact shell section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span>07</span> Contact</p>
+          <h2 id="contact-title">Have a hard problem? <em>Let’s make it tractable.</em></h2>
+          <p>
+            If you’re tackling a backend or full-stack challenge, exploring a
+            collaborative product, or rethinking a system that needs to perform
+            better, I’d enjoy hearing about it.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:abhidba17785@gmail.com">
+              <span>Email</span><strong>abhidba17785@gmail.com</strong><i aria-hidden="true">↗</i>
+            </a>
+            <a href="tel:+919110941068">
+              <span>Phone</span><strong>+91 91109 41068</strong><i aria-hidden="true">↗</i>
+            </a>
+            <a href="https://www.linkedin.com/in/kumar-abhishek-07" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span><strong>/in/kumar-abhishek-07</strong><i aria-hidden="true">↗</i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card reveal reveal-delay" data-contact-form>
+          <div class="form-heading">
+            <div>
+              <span>Start a conversation</span>
+              <h3>Tell me what you’re building.</h3>
+            </div>
+            <i aria-hidden="true"></i>
+          </div>
+          <label>
+            <span>Your name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Jane Smith" required />
+          </label>
+          <label>
+            <span>Email address</span>
+            <input type="email" name="email" autocomplete="email" placeholder="jane@company.com" required />
+          </label>
+          <label>
+            <span>What can we solve?</span>
+            <textarea name="message" rows="5" placeholder="A little context goes a long way…" required></textarea>
+          </label>
+          <button class="button button-primary form-submit" type="submit">
+            Compose email <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note" data-form-note aria-live="polite">
+            This opens your email app — nothing is sent automatically.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand footer-brand" href="#home" aria-label="Back to top">AK</a>
+    <p>Designed and engineered by Abhishek Kumar.</p>
+    <div>
+      <span>© <span data-year>2026</span></span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+
+</html>

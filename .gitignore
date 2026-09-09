@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and local tooling
+.idea/
+.vscode/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Netlify local state
+.netlify/
+
+# Package/build output if tooling is added later
+node_modules/
+dist/
