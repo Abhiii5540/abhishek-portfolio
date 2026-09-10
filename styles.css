@@ -1221,6 +1221,13 @@ h3 {
   text-align: right;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 28px;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
