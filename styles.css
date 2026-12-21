@@ -1257,7 +1257,8 @@ h3 {
 }
 
 .expense-visual,
-.naukri-visual {
+.naukri-visual,
+.bingo-visual {
   display: grid;
   min-height: 590px;
   place-items: center;
@@ -1277,6 +1278,14 @@ h3 {
     #0a0e18;
 }
 
+.bingo-visual {
+  background:
+    radial-gradient(circle at 22% 30%, rgba(157, 140, 255, 0.24), transparent 42%),
+    radial-gradient(circle at 78% 76%, rgba(131, 242, 207, 0.17), transparent 37%),
+    #0c0d1b;
+}
+
+.bingo-visual::before,
 .expense-visual::before,
 .naukri-visual::before,
 .performance-visual::before,
@@ -1340,6 +1349,69 @@ h3 {
 
 .naukri-visual .label-api { top: 11%; }
 .naukri-visual .label-ai { bottom: 10%; }
+
+.bingo-visual .project-window {
+  max-width: 354px;
+}
+
+.bingo-visual .window-bar span {
+  color: var(--mint);
+  font-size: 9px;
+}
+
+.bingo-board {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-block: 14px;
+  font: 600 clamp(14px, 1.5vw, 19px)/1 var(--display);
+  text-align: center;
+}
+
+.bingo-board b {
+  padding-block: 4px 8px;
+  color: var(--muted);
+  font-size: 1.2em;
+}
+
+.bingo-board b:nth-child(-n+2) {
+  color: var(--mint);
+  text-shadow: 0 0 14px rgba(131, 242, 207, 0.55);
+}
+
+.bingo-board span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.bingo-board .called {
+  background: rgba(157, 140, 255, 0.23);
+  color: #d2caff;
+  border-color: rgba(157, 140, 255, 0.5);
+}
+
+.bingo-board .line {
+  background: linear-gradient(135deg, #afffe4, #69dfc0);
+  color: #0a2422;
+  box-shadow: 0 0 16px rgba(131, 242, 207, 0.13);
+}
+
+.bingo-score {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.bingo-score strong {
+  color: var(--mint);
+}
 
 .report-summary,
 .report-row,
@@ -1675,8 +1747,7 @@ h3 {
   border-top: 1px solid var(--line);
 }
 
-.repo-list > a,
-.repo-game {
+.repo-list > a {
   display: grid;
   grid-template-columns: 36px minmax(0, 1fr) 76px 20px;
   align-items: center;
@@ -1691,43 +1762,6 @@ h3 {
 .repo-list > a:hover {
   padding-inline: 14px;
   background: rgba(255, 255, 255, 0.025);
-}
-
-.repo-game {
-  grid-template-columns: 36px minmax(0, 1fr) auto;
-}
-
-.repo-actions {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px 20px;
-}
-
-.repo-actions a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 40px;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.repo-actions a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.repo-actions span {
-  color: var(--mint);
-}
-
-.play-bingo {
-  padding-inline: 15px;
-  color: var(--mint);
-  border: 1px solid rgba(131, 242, 207, 0.38);
-  border-radius: 999px;
-  background: rgba(131, 242, 207, 0.07);
 }
 
 .repo-number {
@@ -2177,7 +2211,9 @@ h3 {
   .project-featured { grid-column: auto; }
   .project-featured .project-visual { min-height: 405px; }
   .project-window { width: 86%; transform: rotate(-2deg); }
-  .naukri-visual .project-window { padding: 15px; }
+  .naukri-visual .project-window,
+  .bingo-visual .project-window { padding: 15px; }
+  .project-featured .bingo-visual { padding-block: 30px; }
   .floating-label { display: none; }
   .project-copy { padding: 28px 23px 34px; }
   .project-details > div { align-items: flex-start; flex-direction: column; gap: 4px; }
@@ -2185,8 +2221,6 @@ h3 {
   .project-compact .project-copy { min-height: auto; }
   .more-work { margin-top: 60px; padding-top: 55px; }
   .repo-list > a { grid-template-columns: 28px minmax(0, 1fr) 18px; gap: 12px; }
-  .repo-game { grid-template-columns: 28px minmax(0, 1fr); gap: 12px; }
-  .repo-actions { grid-column: 2; }
   .repo-language { display: none; }
   .education-card { padding-inline: 5px; }
   .contact-links a { grid-template-columns: 70px minmax(0, 1fr) auto; gap: 10px; }
